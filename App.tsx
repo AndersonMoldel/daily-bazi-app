@@ -64,9 +64,9 @@ const App: React.FC = () => {
       <header className="max-w-4xl w-full mb-8 text-center">
         <div className="flex items-center justify-center gap-2 mb-2">
           <Sparkles className="text-amber-500" size={32} />
-          <h1 className="text-3xl md:text-4xl font-black text-slate-800">日主五行分析</h1>
+          <h1 className="text-3xl md:text-4xl font-black text-slate-800">五行分析</h1>
         </div>
-        <p className="text-slate-500 font-medium">了解您的本命日主與五行屬性</p>
+        <p className="text-slate-500 font-medium">了解您的本命五行屬性</p>
       </header>
 
       <main className="max-w-4xl w-full grid grid-cols-1 lg:grid-cols-12 gap-8">
@@ -159,7 +159,7 @@ const App: React.FC = () => {
                 className="w-full bg-slate-900 hover:bg-black text-white py-3 rounded-2xl font-bold flex items-center justify-center gap-2 mt-4 transition-all shadow-lg"
               >
                 <Search size={20} />
-                取得日主五行分析
+                取得五行分析
               </button>
             </div>
           </div>
@@ -167,7 +167,7 @@ const App: React.FC = () => {
           <div className="bg-indigo-50 p-4 rounded-2xl border border-indigo-100 flex gap-3">
             <Info className="text-indigo-400 shrink-0" size={20} />
             <p className="text-xs text-indigo-700 leading-relaxed font-medium">
-              系統將根據您的出生日期，精確排出您的八字命盤，並分析出代表您本人的「日主」五行屬性。
+              系統將根據您的出生日期，精確分析出代表您本人的五行屬性。
             </p>
           </div>
         </section>
@@ -179,14 +179,14 @@ const App: React.FC = () => {
                 <Sparkles size={48} className="text-slate-300" />
               </div>
               <h3 className="text-lg font-bold text-slate-400">尚未產生分析結果</h3>
-              <p className="text-slate-400 max-w-xs">請於左側輸入出生資訊，點擊按鈕即可獲得您的日主五行分析。</p>
+              <p className="text-slate-400 max-w-xs">請於左側輸入出生資訊，點擊按鈕即可獲得您的五行分析。</p>
             </div>
           ) : (
             <div className="space-y-6">
               <div className="bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-100 space-y-8">
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-100 pb-6">
                   <div>
-                    <h2 className="text-2xl font-black mb-1 text-slate-900">{name} 的日主五行分析</h2>
+                    <h2 className="text-2xl font-black mb-1 text-slate-900">{name} 的五行分析</h2>
                     <p className="text-sm text-slate-500 font-medium">{birthYear}年{birthMonth}月{birthDay}日 · {gender}性</p>
                   </div>
                   <div className="bg-slate-100 px-3 py-1 rounded-lg text-xs font-mono text-slate-500 uppercase">
@@ -196,8 +196,8 @@ const App: React.FC = () => {
 
                 <div>
                   <div className="mb-6">
-                    <h3 className="text-lg font-bold text-slate-800 mb-2">日主五行屬性</h3>
-                    <p className="text-sm text-slate-500 font-medium mb-4">您的日主為五行屬「{results.dayMasterElement}」。</p>
+                    <h3 className="text-lg font-bold text-slate-800 mb-2">五行屬性</h3>
+                    <p className="text-sm text-slate-500 font-medium mb-4">您的五行屬「{results.dayMasterElement}」。</p>
                     <div className="grid grid-cols-1 gap-4">
                       <LuckyColorCard element={results.dayMasterElement} />
                     </div>
